@@ -1,0 +1,39 @@
+{
+  "name": "bug-rollup-plugin-node-externals",
+  "version": "0.0.1",
+  "license": "UNLICENSED",
+  "description": "bug-rollup-plugin-node-externals",
+  "type": "module",
+  "typings": "./dist/index.d.ts",
+  "module": "./dist/esm/index.js",
+  "main": "./dist/cjs/index.cjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build"
+  },
+  "peerDependencies": {
+    "react": "18 || 19"
+  },
+  "devDependencies": {
+    "@types/react": "18",
+    "@types/react-dom": "18",
+    "@vitejs/plugin-react": "5.0.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "rollup-plugin-node-externals": "8.1.0",
+    "typescript": "5.8.2",
+    "vite": "7.1.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
